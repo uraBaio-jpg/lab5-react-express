@@ -1,0 +1,154 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    color: #222;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 35px;
+    color: #222;
+}
+
+.form {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 35px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+    display: grid;
+    gap: 15px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+button,
+.back-button {
+    display: inline-block;
+    padding: 12px 24px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    text-decoration: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover,
+.back-button:hover {
+    background: #1e40af;
+}
+
+.posts {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.card-link {
+    text-decoration: none;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+    cursor: pointer;
+    transition: 0.2s;
+    min-height: 180px;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 18px rgba(0, 0, 0, 0.14);
+}
+
+.card h2 {
+    margin-top: 0;
+    color: #2563eb;
+    margin-bottom: 20px;
+}
+
+.card p {
+    color: black;
+    line-height: 1.6;
+    font-size: 17px;
+}
+
+.post-page {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+    text-align: left;
+}
+
+.post-page h1 {
+    text-align: center;
+    color: #2563eb;
+    margin-bottom: 25px;
+}
+
+.component-id {
+    font-weight: bold;
+    color: black;
+    margin-bottom: 25px;
+}
+
+.info-box {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    border: 1px solid #ddd;
+    margin-bottom: 30px;
+}
+
+.info-box h3 {
+    color: #2563eb;
+    margin-top: 0;
+}
+
+.component-description {
+    font-size: 18px;
+    line-height: 1.7;
+    color: black;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.delete-button {
+    background: #dc2626;
+    margin-top: 10px;
+}
+
+.delete-button:hover {
+    background: #991b1b;
+}
+
+@media (max-width: 700px) {
+    .posts {
+        grid-template-columns: 1fr;
+    }
+}
